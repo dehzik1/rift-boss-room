@@ -1,0 +1,11 @@
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  background: #0c0e0c;
+}
+
+body {
+  overflow: hidden;
+}
